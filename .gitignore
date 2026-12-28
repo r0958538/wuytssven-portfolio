@@ -1,0 +1,38 @@
+### java: compiled bytecode, logs and JVM crash reports ###
+*.class
+*.log
+hs_err_pid*
+
+### IntelliJ IDEA: personal workspace settings and generated output ###
+.idea/
+*.iml
+out/
+
+### Eclipse: workspace metadata and generated output ###
+.apt_generated/
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache/
+bin/
+
+### NetBeans: private settings and generated build output ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+### VS Code: editor-specific workspace settings ###
+.vscode/
+
+### Maven and Gradle: generated build files and local caches ###
+/target/
+/build/
+/.gradle/
+
+### Operating systems: incidental metadata files ###
+.DS_Store
+Thumbs.db
