@@ -1,5 +1,10 @@
 # Sven Wuyts - Developer Portfolio
 
+
+> English summary: Mobile-first portfolio website built with HTML, CSS, vanilla JS and PHP. "Cozy Terminal" concept. Live at https://wuytssven.be
+
+## Nederlands
+
 Welkom bij de repository van mijn persoonlijke portfolio website. Deze website is gebouwd voor de opleiding Programmeren aan Thomas More.
 
 ## Live Demo
